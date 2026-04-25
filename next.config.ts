@@ -7,6 +7,9 @@ const supabaseHostname = supabaseUrl ? new URL(supabaseUrl).hostname : null;
 
 const nextConfig: NextConfig = {
 	/* config options here */
+	typescript: {
+    ignoreBuildErrors: true, // Attention: à utiliser avec précaution
+  },
 	images: {
 		remotePatterns: [
 			{

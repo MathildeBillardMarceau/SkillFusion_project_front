@@ -36,7 +36,7 @@ export default function SingleCourse() {
 	// ici je vérifie s'il y a un connectedUser ou si c'est null
 
 	// const course = courseFromDBData?.courseBySlug; // chemin raccourci pour les éléments de la requête
-	const [course, setCourse] = useState<any>(null);
+	const [course, setCourse] = useState<string>();
 
 	// !!! Récupérer le cours
 	const {
